@@ -13,3 +13,5 @@ Here is my text.
 
 
 Welcome to the writing-samples wiki!
+
+[dominica.stewart@gmail.com](mailto:dominica.stewart@gmail.com)
